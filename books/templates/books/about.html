@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About | Digital Library</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #020617;
+            color: white;
+        }
+
+        header {
+            padding: 20px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(0,0,0,0.4);
+            backdrop-filter: blur(10px);
+        }
+
+        header h1 { color: #38bdf8; }
+
+        nav a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: white;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: #38bdf8; }
+
+        .about-hero {
+            padding: 100px 60px;
+            text-align: center;
+            background: radial-gradient(circle at top, #1e3a8a, #020617);
+        }
+
+        .about-hero h2 {
+            font-size: 50px;
+        }
+
+        .about-hero span { color: #38bdf8; }
+
+        .about-hero p {
+            margin-top: 20px;
+            color: #cbd5f5;
+            font-size: 18px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .content {
+            padding: 80px 60px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+        }
+
+        .box {
+            background: #020617;
+            border: 1px solid #1e293b;
+            border-radius: 20px;
+            padding: 30px;
+            transition: 0.3s;
+        }
+
+        .box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 0 30px #38bdf8;
+        }
+
+        .box h3 {
+            color: #38bdf8;
+            margin-bottom: 15px;
+        }
+
+        .team {
+            text-align: center;
+            padding: 80px 40px;
+            background: black;
+        }
+
+        .team h2 {
+            margin-bottom: 30px;
+            font-size: 40px;
+        }
+
+        .member {
+            display: inline-block;
+            background: #020617;
+            padding: 25px 40px;
+            border-radius: 20px;
+            border: 1px solid #1e293b;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #020617;
+            color: #94a3b8;
+        }
+
+        @media(max-width: 700px) {
+            header { padding: 20px; }
+            .about-hero, .content { padding: 60px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>📚 Digital Library</h1>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/books/">Books</a>
+        <a href="/add/">Add Book</a>
+        <a href="/about/">About</a>
+    </nav>
+</header>
+
+<section class="about-hero">
+    <h2>About <span>Digital Library</span></h2>
+    <p>
+        Digital Library is a smart web-based system designed to make reading
+        and book management simple, fast, and accessible for everyone.
+    </p>
+</section>
+
+<section class="content">
+
+    <div class="box">
+        <h3>📖 Our Purpose</h3>
+        <p>
+            To provide easy online access to books for students, teachers, and
+            lifelong learners using modern web technology.
+        </p>
+    </div>
+
+    <div class="box">
+        <h3>⚙️ Technology</h3>
+        <p>
+            Built using Django, HTML, CSS and SQLite database with secure
+            admin management system.
+        </p>
+    </div>
+
+    <div class="box">
+        <h3>🚀 Features</h3>
+        <p>
+            Book listing, add/edit/delete books, fast search, and responsive
+            design for all devices.
+        </p>
+    </div>
+
+</section>
+
+<section class="team">
+    <h2>Developer</h2>
+    <div class="member">
+        <h3>messi 😎</h3>
+        <p>Web Application Student</p>
+        <p>Digital Library Project 2026</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Digital Library | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
